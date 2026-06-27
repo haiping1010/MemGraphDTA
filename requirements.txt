@@ -1,0 +1,8 @@
+numpy
+pandas
+networkx
+rdkit
+torch
+torch-geometric
+tqdm
+scikit-learn

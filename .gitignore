@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+conda-meta/
+
+# Logs
+*.log
+nohup.out
+slurm-*.out
+
+# Data files
+data/
+datasets/
+raw_data/
+processed_data/
+*.tsv
+*.xlsx
+*.xls
+*.bz2
+*.gz
+*.zip
+
+# Prediction outputs
+outputs/
+results/
+screening_results*/
+*_predictions.csv
+*_ranked*.csv
+*_summary.csv
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+full_model_out*.model
+model_out*.model
+
+# Keep released model files only when intentionally tracked
+!weights/model_out900.model
+!weights/amino_acid_vectors_20dim.pkl
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/

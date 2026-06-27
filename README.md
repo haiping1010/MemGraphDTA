@@ -1,10 +1,10 @@
 # MemGraphDTA
 
-MemGraphDTA is a structure-independent deep learning framework for membrane protein®Cligand affinity prediction. The model integrates molecular graph learning for ligand representation and ESM2-derived residue-level sequence representations for protein encoding, enabling affinity prediction without requiring explicit 3D binding pocket structures.
+MemGraphDTA is a structure-independent deep learning framework for membrane protein-ligand affinity prediction. The model integrates molecular graph learning for ligand representation and ESM2-derived residue-level sequence representations for protein encoding, enabling affinity prediction without requiring explicit 3D binding pocket structures.
 
 ## Overview
 
-MemGraphDTA predicts protein®Cligand binding affinity from two inputs:
+MemGraphDTA predicts protein-ligand binding affinity from two inputs:
 
 1. A small-molecule SMILES string.
 2. A protein amino acid sequence represented as a fixed-length sequence input.
@@ -17,21 +17,21 @@ For proteins longer than 1020 amino acids, users should split the protein sequen
 
 ```text
 MemGraphDTA/
-©¿©§©§ README.md
-©¿©§©§ requirements.txt
-©¿©§©§ LICENSE
-©¿©§©§ .gitignore
-©¿©§©§ models/
-©¶   ©¿©§©§ __init__.py
-©¶   ©∏©§©§ gcn.py
-©¿©§©§ weights/
-©¶   ©¿©§©§ model_out900.model
-©¶   ©∏©§©§ amino_acid_vectors_20dim.pkl
-©¿©§©§ scripts/
-©¶   ©¿©§©§ predict.py
-©¶   ©∏©§©§ prepare_input.py
-©∏©§©§ docs/
-    ©∏©§©§ input_format.md
+     README.md
+     requirements.txt
+     LICENSE
+     .gitignore
+     models/
+     __init__.py
+     gcn.py
+     weights/
+        model_out900.model( please download from https://figshare.com/s/bb8d4895dab169c27baa )
+        amino_acid_vectors_20dim.pkl
+    scripts/
+       predict.py
+       prepare_input.py
+    docs/
+       input_format.md
 ```
 
 ## Installation
@@ -89,7 +89,7 @@ python scripts/predict.py \
   --output predictions.csv
 ```
 
-The output file contains the predicted affinity score for each protein®Cligand pair.
+The output file contains the predicted affinity score for each proteinÊØèligand pair.
 
 ## Output Format
 
